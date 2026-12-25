@@ -13,9 +13,11 @@
 
 ## Bilgiler Nereye Gider
 
-Yalnızca sizin seçtiğiniz yöneticilere, WISECP’nin e-posta ayarlarıyla. Başka bir yere istek göndermez.
+Yalnızca sizin seçtiğiniz yöneticilere, WISECP’nin e-posta ayarlarıyla.
 
-Çiy geliştiriciye veya üçüncü bir tarafa bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
+Günde bir kez ve **Şimdi Yenile**’ye basınca, yeni sürüm çıkıp çıkmadığına GitHub’dan bakar. Bu istekte sizinle veya müşterilerinizle ilgili bilgi bulunmaz. GitHub yalnızca sunucunuzun IP adresini görür.
+
+Çiy geliştiriciye bilgi göndermez. İçinde analiz, izleme, reklam veya uzaktan yüklenen kod yoktur. Yazı tipini de kendi içinden yükler.
 
 ## İzinler
 
