@@ -4,6 +4,10 @@
 
 - Yeni sürüm çıkınca modülün ekranında yazar.
 
+### Düzeltme, 25 Aralık 2026
+
+- Günlük özet sıraya konmaz, hemen gönderilir. E-posta sunucusu reddederse ekranda "gönderildi" yazmaz.
+
 ## 0.1.0, 25 Aralık 2026
 
 İlk sürüm.
